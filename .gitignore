@@ -15,10 +15,5 @@ a.dat
 2/data.py
 2/pandas/__pycache__/data.cpython-313.pyc
 data.pkl
-3/orders.csv
-3/pandas basics pt.2/orders.csv
 .vscode/launch.json
-3/pandas basics pt.2/orders_clean.csv
-3/pandas basics pt.2/orders_clean_df2.csv
-3/pandas basics pt.2/orders_clean_df3.csv
-3/pandas basics pt.2/orders_clean_df4.csv
+*.csv
