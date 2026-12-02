@@ -14,7 +14,10 @@ df3['order_weekday'] = df3['order_date'].dt.day_name()
 
 df3['is_weekend'] = df3['order_date'].dt.weekday >= 5
 
-df3['delivery_date'] = df3['order_date'] + pd.to_timedelta(df['delivery_days'], unit='D')
+df3 = df3.merge(df[['order_id', 'delivery_days']], on='order_id', how='left')
+df3['delivery_date'] = df3['order_date'] + pd.to_timedelta(df3['delivery_days'], unit='D')
+df3 = df3.drop(columns=['delivery_days'])
+
 
 df3['days_to_month_end'] = df3['order_date'].dt.days_in_month - df3['order_date'].dt.day
 

@@ -12,7 +12,6 @@ df4 = df4.drop_duplicates(
     keep='first'
 ).reset_index(drop=True)
 
-df4['order_id'] = df['order_id']
 df4 = df4.sort_values(by=['order_id'], ascending=[True]).reset_index(drop=True)
 
 print(df4)
