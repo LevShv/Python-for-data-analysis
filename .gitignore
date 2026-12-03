@@ -17,3 +17,5 @@ a.dat
 data.pkl
 .vscode/launch.json
 *.csv
+*.json
+*.parquet
