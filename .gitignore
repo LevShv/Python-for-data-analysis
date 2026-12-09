@@ -21,3 +21,6 @@ data.pkl
 *.parquet
 *.h5
 
+4/SQL.txt
+*.db
+
