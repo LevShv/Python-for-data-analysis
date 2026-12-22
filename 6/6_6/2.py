@@ -15,7 +15,7 @@ def plot_revenue(ax, color="#0072B2", date_interval=None):
     ax.plot(df["date"], df["revenue"] / 1000, color=color, linewidth=1.8)
     ax.set_title("Динамика дневной выручки", loc="left", fontsize=12, fontweight="bold")
     ax.set_xlabel("Дата (день)")
-    ax.set_ylabel("Выручка, тыс. ₽")
+    ax.set_ylabel("Выручка, тыс. P")
     ax.set_ylim(bottom=0)
     if date_interval:
         ax.xaxis.set_major_locator(mdates.DayLocator(interval=date_interval))
@@ -38,7 +38,7 @@ def plot_scatter(ax, color="#0072B2"):
     )
     ax.set_title("Пользователи и выручка", loc="left", fontsize=12, fontweight="bold")
     ax.set_xlabel("Пользователи, чел.")
-    ax.set_ylabel("Выручка, тыс. ₽")
+    ax.set_ylabel("Выручка, тыс. P")
     ax.set_xlim(left=0)
     ax.set_ylim(bottom=0)
     clean_axes(ax)
@@ -55,13 +55,7 @@ def show_all():
     plot_revenue(axes[0], color="#0072B2", date_interval=25)
     plot_conversion(axes[1], color="#56B4E9")
     plot_scatter(axes[2], color="#E69F00")
-
-    print("Число Axes на Figure:", len(fig.axes))
-    print("Line Artists на axes[0]:", len(axes[0].lines))
-    print("Patch Artists (столбцы) на axes[1]:", len(axes[1].patches))
-    print("Collection Artists (точки) на axes[2]:", len(axes[2].collections))
     plt.show()
-
 
 show_single(plot_revenue, figsize=(9, 4))
 show_single(plot_conversion, figsize=(7, 4))
