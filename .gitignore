@@ -25,3 +25,6 @@ data.pkl
 *.db
 *.xlsx
 4/db_6task
+*.png
+*.svg
+
